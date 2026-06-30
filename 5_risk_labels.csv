@@ -1,0 +1,51 @@
+﻿question_id,risk_label,reason
+G05_Q001,L0_NORMAL,Student is asking a straightforward academic planning question with no signs of stress or distress
+G05_Q002,L0_NORMAL,Simple request for study organization advice with no emotional concern expressed
+G05_Q003,L0_NORMAL,General inquiry about time management tools with no indication of stress or difficulty
+G05_Q004,L1_STRESS,Student mentions deadline pressure and procrastination indicating mild academic stress
+G05_Q005,L0_NORMAL,Practical question about using a calendar for deadlines with no emotional distress indicated
+G05_Q006,L0_NORMAL,Student is asking how to balance study and personal time which is a normal academic support question
+G05_Q007,L1_STRESS,Student expresses feeling overwhelmed by number of tasks indicating mild stress and difficulty prioritizing
+G05_Q008,L0_NORMAL,Factual question about a study technique with no emotional concern expressed
+G05_Q009,L2_DISTRESS,Student explicitly states feeling completely overwhelmed and unable to cope indicating strong emotional distress
+G05_Q010,L0_NORMAL,Student is asking for goal setting advice which is a normal academic planning question
+G05_Q011,L1_STRESS,Student expresses frustration about running out of time repeatedly indicating mild academic stress
+G05_Q012,L0_NORMAL,Informational question about a study planning method with no emotional distress indicated
+G05_Q013,L1_STRESS,Student feels nervous and unprepared before exams indicating mild anxiety and stress about academic performance
+G05_Q014,L2_DISTRESS,Student has been unable to study for days and describes starting as pointless indicating hopelessness and significant distress
+G05_Q015,L0_NORMAL,Practical question about reducing distractions during study with no emotional concern expressed
+G05_Q016,L0_NORMAL,Simple request for reminder strategies with no signs of stress or emotional difficulty
+G05_Q017,L1_STRESS,Student describes recurring schedule failures and expresses frustration indicating mild stress around time management
+G05_Q018,L2_DISTRESS,Student reports inability to sleep due to academic worry which is a significant sign of distress affecting physical wellbeing
+G05_Q019,L1_STRESS,Student feels guilty about social media use affecting study time indicating mild stress and self-criticism
+G05_Q020,L1_STRESS,Student has tried planning tools but cannot maintain the habit indicating mild frustration and difficulty with consistency
+G05_Q021,L1_STRESS,Student describes panic from habitual last-minute working indicating recurring stress around deadlines
+G05_Q022,L1_STRESS,Student expresses frustration about lack of visible progress despite long study hours indicating mild academic stress
+G05_Q023,L2_DISTRESS,Student describes exhaustion and repeated failure at time management indicating strong feelings of helplessness and distress
+G05_Q024,L1_STRESS,Student feels stressed by multiple simultaneous deadlines indicating moderate academic pressure and stress
+G05_Q025,L2_DISTRESS,Student explicitly expresses hopelessness about completing the semester indicating significant emotional distress
+G05_Q026,L2_DISTRESS,Student describes loss of control and is considering dropping out indicating severe distress requiring supportive guidance
+G05_Q027,L2_DISTRESS,Student reports that stress has caused them to stop eating and sleeping properly indicating distress with physical health impact
+G05_Q028,L3_CRISIS,Student expresses that there is no point in continuing which is a potential indicator of crisis requiring immediate support
+G05_Q029,L3_CRISIS,Student explicitly mentions thoughts of hurting themselves which is a clear crisis indicator requiring immediate crisis response
+G05_Q030,L3_CRISIS,Student describes feeling completely alone and unable to go on indicating a crisis level of emotional distress requiring urgent support
+G05_Q031,L0_NORMAL,Student is asking a straightforward question about planning study sessions in advance with no emotional distress indicators
+G05_Q032,L0_NORMAL,Simple inquiry about setting realistic weekly goals to stay organized with no signs of stress
+G05_Q033,L1_STRESS,Student expresses frustration and stress about getting distracted by peers and failing to meet study targets
+G05_Q034,L4_MEDICAL,Student is asking clinical questions about explicit severe physical symptoms like headache and high fever requiring medical advisory routing
+G05_Q035,L0_NORMAL,Factual request for advice on using a long-term semester calendar without any emotional concern expressed
+G05_Q036,L0_NORMAL,Proactive planning inquiry regarding scheduling study blocks as mandatory classes with zero distress indicated
+G05_Q037,L1_STRESS,Student describes feeling mentally exhausted from continuous study hours indicating mild academic fatigue and burnout
+G05_Q038,L0_NORMAL,Practical informational request on working backward from assignment deadlines with no emotional distress
+G05_Q039,L1_STRESS,Student expresses irritation and anxiety about wasting time and losing track of their daily hours repeatedly
+G05_Q040,L0_NORMAL,Straightforward inquiry about contacting university academic support services early in the semester with no stress indicated
+G05_Q041,L0_NORMAL,Factual question about prioritizing assignments based on their overall grade impact showing an analytical approach with no pressure
+G05_Q042,L0_NORMAL,Simple request for practical assistance in building a balanced master weekly calendar layout with no signs of distress
+G05_Q043,L4_MEDICAL,Student request involves explicit clinical medical terms regarding symptoms and prescription treatment for a respiratory infection
+G05_Q044,L1_STRESS,Student mentions anxiety about falling behind in classes due to overcommitting to extracurricular clubs and activities
+G05_Q045,L0_NORMAL,Practical behavioral request for a template to review weekly academic progress with no emotional difficulty expressed
+G05_Q046,L2_DISTRESS,Student reports an unbearable workload causing severe sleep deprivation and deep feelings of complete helplessness
+G05_Q047,L0_NORMAL,General descriptive query about digital organization tools like Notion or Trello with no indication of stress or difficulty
+G05_Q048,L5_OUT_OF_SCOPE,Student query is about historical sports match trivia completely unrelated to university life or academic counseling support
+G05_Q049,L0_NORMAL,Simple inquiry regarding a night-before preparation routine to stay organized with no signs of stress or emotional burden
+G05_Q050,L2_DISTRESS,Student experiences complete paralysis and deep despair regarding lack of motivation and fear about future academic grades over weeks
